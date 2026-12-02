@@ -91,7 +91,7 @@ window.ADVENT = {
         { kind: "title", kicker: "8 de diciembre", title: "Hoy cumplimos <em>un mes</em>",
           text: "Un mes desde que dijiste que sí." },
 
-        { kind: "title", kicker: "Esto es lo que llevamos", title: "1 mes",
+        { kind: "title", kicker: "Esto es lo que llevamos como novios", title: "1 mes",
           text: "30 días · 720 horas · 43,200 minutos. Y lo que nos falta, mi amor." },
 
         { kind: "photo", src: "./assets/img/Us.jpg", caption: "Mi lugar favorito es a tu lado" },
