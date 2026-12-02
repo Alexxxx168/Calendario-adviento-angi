@@ -42,7 +42,7 @@ window.ADVENT = {
       song: "Ojos color sol", artist: "Calle 13 ft. Silvio Rodríguez",
       lyrics: "Cada vez que suena esta canción\nme acuerdo de vos pq es la que te cante cada vez que sonaba en nuestras llamadas",
       photo: "./assets/img/foto2.jpeg",
-      audio: "./assets/music/ojos.mp3",
+      audio: "./assets/music/Ojos.mp3",
       note: "Suena y solo pienso en tus ojos y en tu hermosa sonrisa y de lo bien que se siente estar contigo, recuerdo nuestras primeras llamadas jugando a ordenar una biblioteca, poner música y que ambos cantáramos, hablar hasta quedarnos dormidos y sentir esa paz que nunca había sentido antes, te amo muchísimo."
     },
 
